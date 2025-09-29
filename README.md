@@ -1,2 +1,2 @@
 # Pizza-Sales-Report
-Power bi Pizza Sales Report - Pbix, sample data excel and sql queries 
+The project contains my Power bi Pizza Sales Report - Pbix, sample data excel data and sql queries 
